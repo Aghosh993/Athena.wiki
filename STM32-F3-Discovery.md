@@ -59,3 +59,7 @@ git clone https://github.com/texane/stlink
 Next, follow the tutorial on the [Github page](https://github.com/texane/stlink/blob/master/doc/compiling.md).
 
 An alternative to the above procedure of compiling from source is installation via your distro package manager. Please refer to Texane's tutorial on the stlink repo home page for more info on this.
+
+## Next Steps
+
+It is a good idea to look at the Black Magic Probe [quickstart](https://github.com/blacksphere/blackmagic/wiki/Getting-Started) regarding initial setup and use of the Virtual COM port and GDB server functionalities provided.
